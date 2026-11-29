@@ -50,10 +50,10 @@ const REAL_LUNGS_HOTSPOTS: OrganHotspot[] = [
 ];
 
 const REAL_DIGESTIVE_HOTSPOTS: OrganHotspot[] = [
-  { id: "acid_reflux", name: "Acid Reflux / Heartburn", topPercent: 24, leftPercent: 54, regionId: "gi_endo", anatomicalLabel: "Gastroesophageal Junction" },
-  { id: "nausea_vomiting", name: "Nausea & Gastric Stasis", topPercent: 44, leftPercent: 56, regionId: "gi_endo", anatomicalLabel: "Gastric Body" },
-  { id: "excessive_hunger", name: "Hepatic / Metabolic", topPercent: 32, leftPercent: 34, regionId: "gi_endo", anatomicalLabel: "Hepatic Lobe" },
-  { id: "abdominal_pain", name: "Abdominal & Intestinal Cramping", topPercent: 74, leftPercent: 50, regionId: "gi_endo", anatomicalLabel: "Intestinal Peristalsis" },
+  { id: "acid_reflux", name: "Acid Reflux / Heartburn", topPercent: 18, leftPercent: 52, regionId: "gi_endo", anatomicalLabel: "Gastroesophageal Junction" },
+  { id: "nausea_vomiting", name: "Nausea & Gastric Stasis", topPercent: 40, leftPercent: 62, regionId: "gi_endo", anatomicalLabel: "Gastric Body" },
+  { id: "excessive_hunger", name: "Hepatic / Metabolic", topPercent: 36, leftPercent: 36, regionId: "gi_endo", anatomicalLabel: "Hepatic Lobe" },
+  { id: "abdominal_pain", name: "Abdominal & Intestinal Cramping", topPercent: 66, leftPercent: 50, regionId: "gi_endo", anatomicalLabel: "Intestinal Peristalsis" },
 ];
 
 export const AnatomyMap: React.FC<AnatomyMapProps> = ({
@@ -352,7 +352,7 @@ export const AnatomyMap: React.FC<AnatomyMapProps> = ({
           <div className="relative w-full h-full flex items-center justify-center animate-fadeIn">
             <div className="absolute w-56 h-56 rounded-full bg-amber-500/15 blur-2xl pointer-events-none" />
 
-            <div className="relative w-60 h-68 flex items-center justify-center">
+            <div className="relative w-44 h-72 flex items-center justify-center">
               <img
                 src="/assets/real_digestive.png"
                 alt="Realistic 3D Gastrointestinal & Hepatic System"
