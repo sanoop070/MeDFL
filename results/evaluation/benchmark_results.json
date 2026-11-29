@@ -1,0 +1,279 @@
+{
+  "metadata": {
+    "dataset_name": "Diseases_and_Symptoms_dataset.csv",
+    "total_samples": 96088,
+    "train_samples": 76870,
+    "test_samples": 19218,
+    "num_features": 230,
+    "num_classes": 100,
+    "model_architecture": "MLP (Input: 230 -> 64 -> 32 -> Output: 100)",
+    "total_parameters": 20164,
+    "rounds": 8,
+    "local_epochs": 3,
+    "total_epochs": 24,
+    "learning_rate": 0.005,
+    "dp_sigma": 0.05
+  },
+  "federated": {
+    "accuracy": 88.94,
+    "precision_macro": 89.85,
+    "recall_macro": 88.8,
+    "f1_macro": 88.74,
+    "precision_weighted": 90.0,
+    "recall_weighted": 88.94,
+    "f1_weighted": 88.88,
+    "top3_accuracy": 98.38
+  },
+  "federated_heart": {
+    "heart_samples": 814,
+    "heart_accuracy": 96.19,
+    "heart_recall": 60.12,
+    "heart_f1": 60.27
+  },
+  "federated_diabetes": {
+    "diabetes_samples": 484,
+    "diabetes_accuracy": 91.74,
+    "diabetes_recall": 20.38,
+    "diabetes_f1": 21.23
+  },
+  "centralized": {
+    "accuracy": 88.47,
+    "precision_macro": 89.14,
+    "recall_macro": 88.27,
+    "f1_macro": 88.38,
+    "precision_weighted": 89.16,
+    "recall_weighted": 88.47,
+    "f1_weighted": 88.47,
+    "top3_accuracy": 98.1
+  },
+  "centralized_heart": {
+    "heart_samples": 814,
+    "heart_accuracy": 95.45,
+    "heart_recall": 36.71,
+    "heart_f1": 36.96
+  },
+  "centralized_diabetes": {
+    "diabetes_samples": 484,
+    "diabetes_accuracy": 91.32,
+    "diabetes_recall": 12.17,
+    "diabetes_f1": 12.71
+  },
+  "local_only_avg": {
+    "accuracy": 88.39,
+    "precision_macro": 89.04,
+    "recall_macro": 88.34,
+    "f1_macro": 88.23,
+    "precision_weighted": 89.26,
+    "recall_weighted": 88.39,
+    "f1_weighted": 88.38,
+    "top3_accuracy": 98.19
+  },
+  "local_clients": [
+    {
+      "accuracy": 88.55,
+      "precision_macro": 89.31,
+      "recall_macro": 88.52,
+      "f1_macro": 88.44,
+      "precision_weighted": 89.54,
+      "recall_weighted": 88.55,
+      "f1_weighted": 88.58,
+      "top3_accuracy": 98.23
+    },
+    {
+      "accuracy": 88.48,
+      "precision_macro": 89.07,
+      "recall_macro": 88.48,
+      "f1_macro": 88.39,
+      "precision_weighted": 89.34,
+      "recall_weighted": 88.48,
+      "f1_weighted": 88.53,
+      "top3_accuracy": 98.28
+    },
+    {
+      "accuracy": 88.14,
+      "precision_macro": 88.74,
+      "recall_macro": 88.01,
+      "f1_macro": 87.86,
+      "precision_weighted": 88.9,
+      "recall_weighted": 88.14,
+      "f1_weighted": 88.03,
+      "top3_accuracy": 98.05
+    }
+  ],
+  "fl_convergence_history": [
+    {
+      "round": 1,
+      "test_accuracy": 88.75,
+      "test_loss": 0.2475,
+      "client_train_accs": [
+        89.88,
+        89.91,
+        89.05
+      ],
+      "dp_epsilon": 9.0
+    },
+    {
+      "round": 2,
+      "test_accuracy": 89.31,
+      "test_loss": 0.2224,
+      "client_train_accs": [
+        89.97,
+        90.0,
+        89.64
+      ],
+      "dp_epsilon": 18.0
+    },
+    {
+      "round": 3,
+      "test_accuracy": 89.23,
+      "test_loss": 0.2181,
+      "client_train_accs": [
+        90.34,
+        90.07,
+        90.08
+      ],
+      "dp_epsilon": 27.0
+    },
+    {
+      "round": 4,
+      "test_accuracy": 89.29,
+      "test_loss": 0.2154,
+      "client_train_accs": [
+        90.06,
+        90.16,
+        89.88
+      ],
+      "dp_epsilon": 36.0
+    },
+    {
+      "round": 5,
+      "test_accuracy": 89.17,
+      "test_loss": 0.2169,
+      "client_train_accs": [
+        90.33,
+        90.39,
+        89.96
+      ],
+      "dp_epsilon": 45.0
+    },
+    {
+      "round": 6,
+      "test_accuracy": 89.1,
+      "test_loss": 0.2123,
+      "client_train_accs": [
+        90.43,
+        90.84,
+        90.13
+      ],
+      "dp_epsilon": 54.0
+    },
+    {
+      "round": 7,
+      "test_accuracy": 89.04,
+      "test_loss": 0.2111,
+      "client_train_accs": [
+        90.45,
+        90.7,
+        90.62
+      ],
+      "dp_epsilon": 63.0
+    },
+    {
+      "round": 8,
+      "test_accuracy": 88.94,
+      "test_loss": 0.2149,
+      "client_train_accs": [
+        91.1,
+        90.69,
+        90.31
+      ],
+      "dp_epsilon": 72.0
+    }
+  ],
+  "central_convergence_history": [
+    {
+      "epoch": 3,
+      "test_accuracy": 89.05
+    },
+    {
+      "epoch": 6,
+      "test_accuracy": 88.86
+    },
+    {
+      "epoch": 9,
+      "test_accuracy": 88.93
+    },
+    {
+      "epoch": 12,
+      "test_accuracy": 88.95
+    },
+    {
+      "epoch": 15,
+      "test_accuracy": 88.8
+    },
+    {
+      "epoch": 18,
+      "test_accuracy": 88.67
+    },
+    {
+      "epoch": 21,
+      "test_accuracy": 88.56
+    },
+    {
+      "epoch": 24,
+      "test_accuracy": 88.47
+    }
+  ],
+  "scaling_experiments": {
+    "N3_iid": {
+      "accuracy": 88.94,
+      "precision_macro": 89.85,
+      "recall_macro": 88.8,
+      "f1_macro": 88.74,
+      "precision_weighted": 90.0,
+      "recall_weighted": 88.94,
+      "f1_weighted": 88.88,
+      "top3_accuracy": 98.38
+    },
+    "N5_iid": {
+      "accuracy": 89.23,
+      "precision_macro": 89.67,
+      "recall_macro": 89.27,
+      "f1_macro": 89.11,
+      "precision_weighted": 89.95,
+      "recall_weighted": 89.23,
+      "f1_weighted": 89.22,
+      "top3_accuracy": 98.47
+    },
+    "N10_iid": {
+      "accuracy": 89.15,
+      "precision_macro": 89.57,
+      "recall_macro": 89.12,
+      "f1_macro": 89.04,
+      "precision_weighted": 89.76,
+      "recall_weighted": 89.15,
+      "f1_weighted": 89.17,
+      "top3_accuracy": 98.48
+    },
+    "N3_non_iid": {
+      "accuracy": 77.85,
+      "precision_macro": 80.3,
+      "recall_macro": 77.81,
+      "f1_macro": 77.45,
+      "precision_weighted": 80.72,
+      "recall_weighted": 77.85,
+      "f1_weighted": 77.64,
+      "top3_accuracy": 95.08
+    },
+    "N5_non_iid": {
+      "accuracy": 48.6,
+      "precision_macro": 66.03,
+      "recall_macro": 48.33,
+      "f1_macro": 47.45,
+      "precision_weighted": 66.54,
+      "recall_weighted": 48.6,
+      "f1_weighted": 47.62,
+      "top3_accuracy": 80.73
+    }
+  }
+}
