@@ -1699,7 +1699,7 @@ class ClinicalExplainer:
                       className="mt-3 w-full py-1.5 rounded-lg bg-emerald-400 hover:bg-emerald-300 text-black font-bold text-[11px] flex items-center justify-center gap-1.5 transition"
                     >
                       <span>⚡</span>
-                      <span>Sync Symptoms to 2D Body Map</span>
+                      <span>Sync Symptoms to 3D Anatomy Map</span>
                     </button>
                   </div>
                 )}
